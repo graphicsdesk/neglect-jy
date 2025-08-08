@@ -7,12 +7,588 @@
       "root": "./src/partials",
       "locals": {
         "top": [],
-        "body": [],
+        "body": [
+          {
+            "type": "text",
+            "value": "The night New York Police Department officers forcibly entered Hamilton Hall to arrest the pro-Palestinian protesters who had occupied the building, Nathan Walker made up his mind."
+          },
+          {
+            "type": "text",
+            "value": "Standing at Amsterdam Avenue and West 116th Street on the evening of April 30, 2024, Walker, an assistant programmer analyst in the Columbia libraries who participated in the “Gaza Solidarity Encampment,” watched as police officers climbed from a massive armored vehicle into a second-story window in Hamilton. He stayed where he was until after the sweep, watching as officers led zip-tied protesters to police vans."
+          },
+          {
+            "type": "text",
+            "value": "Walker had been hired the year prior, working in a staff office in Butler Library to help develop the library’s website."
+          },
+          {
+            "type": "text",
+            "value": "For the first few days of the “Gaza Solidarity Encampment,” he had helped demonstrators with overnight security, keeping watch after work until 4 or 5 a.m. before falling asleep on the subway ride back to his apartment in Brooklyn, returning for work a few hours later. He would later join the encampment, pitching his own tent and getting involved in organizing."
+          },
+          {
+            "type": "text",
+            "value": "Only after he left campus on the night of the occupation of Hamilton did he see, through videos posted online, the full extent of <a href=\"https://www.columbiaspectator.com/main/2024/05/12/in-focus-when-hamilton-hall-became-hinds-hall/\">what unfolded</a> inside campus. Police wielding batons shoved protesters away from the doors and dragged one on the ground by their legs, according to video of the sweep. Another protester tumbled down the stairs amid the havoc. Days later, the NYPD announced that an officer had accidentally <a href=\"https://www.columbiaspectator.com/news/2024/05/03/officer-fired-gun-during-hamilton-hall-sweep-nypd-confirms/\">fired a gun</a> inside the building."
+          },
+          {
+            "type": "text",
+            "value": "The night of the sweep, Walker began writing his <a href=\"https://drive.google.com/file/d/19rWZdaya-hpJVHN8r8xisRiYi9mV_spe/view?usp=sharing\">resignation letter</a>."
+          },
+          {
+            "type": "text",
+            "value": "“It felt like there was nothing more that I could get out of continuing to work for Columbia that was worth as much as the message I could send by saying that this is unacceptable—what the University has done is unacceptable—and I cannot continue to be a part of this university because of their actions,” Walker told Spectator."
+          },
+          {
+            "type": "text",
+            "value": "Walker’s decision preceded a year of continued pro-Palestinian protests, campus upheaval, and federal scrutiny. In January, Katherine Franke, BC ’81, a tenured law school professor, left<a href=\"https://www.columbiaspectator.com/news/2025/01/16/law-professor-katherine-franke-bc-81-departs-following-investigation-into-alleged-discriminatory-harassment/\"> the University</a> after an investigation into alleged discriminatory harassment related to her pro-Palestinian advocacy on campus. In March, the University <a href=\"https://www.columbiaspectator.com/news/2025/03/13/ujb-issues-expulsions-degree-revocations-and-suspensions-for-hamilton-hall-occupation/\">suspended, expelled</a>, and revoked the degrees of students for participating in the occupation of Hamilton Hall. While much of the public attention focused on students and faculty, some staff members—among the 15,000 employees in non-teaching roles across administration, libraries, research, and support services who help run the University—described being silenced, and in some cases, driven out."
+          },
+          {
+            "type": "text",
+            "value": "In interviews with Spectator, 16 current and former administrative staff across seven schools and academic centers described a climate of fear, isolation, and institutional neglect. Some helped organize or participated in protests; others supported from the sidelines or stayed quiet. All of them said they were deeply disturbed by the University’s actions and felt unsafe speaking out."
+          },
+          {
+            "type": "text",
+            "value": "All but three requested anonymity, citing job insecurity and fear of retaliation."
+          },
+          {
+            "type": "text",
+            "value": "\"Debate of issues that impact the world and freedom of expression are fundamental to who we are as a University,” a University spokesperson wrote in a statement to Spectator. “We encourage members of our community to feel free to express their views while abiding by our rules and processes.”"
+          },
+          {
+            "type": "text",
+            "value": "The day after the police sweep of Hamilton Hall, Walker had not yet finished writing his resignation letter. He tried to return to work as usual."
+          },
+          {
+            "type": "text",
+            "value": "“I could not sit down to contribute to the work I was supposed to be doing because I just felt like I was contributing to so much harm to people I love,” he said."
+          },
+          {
+            "type": "text",
+            "value": "<b>A ‘sacrificial lamb’</b>"
+          },
+          {
+            "type": "text",
+            "value": "Walker was not the only administrative staff member to leave the University in the aftermath of campus arrests and protest-related policy changes. One staff member Spectator spoke to departed voluntarily in the spring of 2024, and another resigned in June."
+          },
+          {
+            "type": "text",
+            "value": "“It really does remind me of breaking up with a romantic partner,” the staff member who resigned in June said. “The perception is like, ‘Oh, it’s this amazing Ivy League institution, and if you get your leg in here, then it unlocks the rest of the world for you.’ And I thought that when I came here.”"
+          },
+          {
+            "type": "text",
+            "value": "But not all staff who left did so by their own choice."
+          },
+          {
+            "type": "text",
+            "value": "Clara Coyote, an administrative assistant in the department of Germanic languages, had participated in pro-Palestinian protests during her lunch breaks and off-hours. Her supervisors knew, she said, and hadn’t raised concerns or made a complaint."
+          },
+          {
+            "type": "text",
+            "value": "After she was arrested during the NYPD’s first sweep of the encampment in April 2024, the University placed Coyote on paid suspension and launched an investigation."
+          },
+          {
+            "type": "text",
+            "value": "On May 7, 2024, she joined a Zoom call with her union representatives and a human resources administrator to discuss her involvement in the encampment. Three days later, she was told her employment had been terminated."
+          },
+          {
+            "type": "text",
+            "value": "Coyote contested the decision with support from United Auto Workers Local 2110, arguing that her protest activity occurred off the clock, and it was unclear how the University even knew of her arrest, as records were sealed—a point her union representatives raised during the grievance meeting, according to a letter obtained by Spectator sent after the grievance meeting from Columbia’s labor relations office to UAW Local 2110."
+          },
+          {
+            "type": "text",
+            "value": "The University asserted that the termination decision was not based on Coyote’s arrest, but on “her decision to enter and remain in the encampment” on the day of the sweep, according to the letter."
+          },
+          {
+            "type": "text",
+            "value": "But, Coyote told Spectator, this was not applied equally to everyone under her contract—she said she knew other staff who participated in the encampment that were not arrested and not fired."
+          },
+          {
+            "type": "text",
+            "value": "“From a labor perspective, that’s not how it works if you’re a unionized worker,” she said, referring to the University’s justification for her termination."
+          },
+          {
+            "type": "text",
+            "value": "By the time her case reached full arbitration eight months later, she said University administrators admitted they had “no real case” for firing her."
+          },
+          {
+            "type": "text",
+            "value": "In response to a detailed request for comment regarding Coyote’s case, the University declined to comment on individual personnel matters."
+          },
+          {
+            "type": "text",
+            "value": "Coyote ultimately reached a $50,000 settlement with the University."
+          },
+          {
+            "type": "text",
+            "value": "<i>[READ MORE: </i><a href=\"https://www.columbiaspectator.com/news/2024/10/10/staff-member-reaches-50000-settlement-with-the-university-following-termination/\"><i>Staff member reaches $50,000 settlement with Columbia following termination</i></a><i>]</i>"
+          },
+          {
+            "type": "text",
+            "value": "“I think they knew that they had a unilateral power over employees that they didn’t have over students,” Coyote said. “Particularly being staff members who are clerical, there is a feeling that maybe we could be replaced, and that we should be afraid of losing our jobs at any moment.”"
+          },
+          {
+            "type": "text",
+            "value": "Since leaving Columbia, Coyote has begun studies at the City University of New York School of Labor and Urban Studies. She donated $7,000 of her settlement to Palestinian aid initiatives and plans to continue donating."
+          },
+          {
+            "type": "text",
+            "value": "“Clara was a sacrificial lamb,” Zachary Valdez, a union steward in Local 2110 who worked closely with Coyote on her case, said. “Clara was meant to be an example of what would happen to any other staff who decided to speak out or participate in protests, and that includes just attending a peaceful rally or any sort of peaceful demonstration on campus.”"
+          },
+          {
+            "type": "text",
+            "value": "In their interviews with Spectator, four staff members directly referenced the University’s terminations of staff who participated in pro-Palestinian activity as a basis for their fear of protesting or voicing their opinions in the office."
+          },
+          {
+            "type": "text",
+            "value": "In total, at least four Columbia and Barnard staff members were <a href=\"https://www.columbiaspectator.com/news/2024/10/02/hundreds-sign-petition-condemning-firing-of-pro-palestinian-staff-members/\">fired</a> in the spring and summer of 2024 in what advocates described as retaliatory actions tied to protest involvement or pro-Palestinian advocacy, according to an <a href=\"https://docs.google.com/document/u/1/d/1CQ4suCreYK_Y6WY3ZrtVV-Wc-F4D9NXs6VB3k597z0g/pub\">open letter</a> by University affiliates and non-affiliates that called for the reinstatement of the fired workers. While disciplinary action against students and faculty came later—after investigations or hearings—staff consequences were swift."
+          },
+          {
+            "type": "text",
+            "value": "“It’s designed to have a chilling effect,” Valdez said. “And I do think it has had a chilling effect because people are afraid of voicing support.”"
+          },
+          {
+            "type": "text",
+            "value": "<b>Fear, frustration, fallout</b>"
+          },
+          {
+            "type": "image",
+            "value": {
+              "width": "50%",
+              "asset": "https://cloudfront-us-east-1.images.arcpublishing.com/spectator/Y36SB3GKYVB3JLUR46D2BF44TA.jpeg",
+              "caption": "",
+              "credit": "Anaïs Fotsing / Deputy Illustrations Editor"
+            }
+          },
+          {
+            "type": "text",
+            "value": "Amid campus upheaval, many staff members stayed quiet. Some supported protesters however they could: taking students home from One Police Plaza, driving supplies back and forth, dropping items off at dorms, or buying juice, blankets, and electrolyte powder. But above all, many staff told Spectator they were gripped by a fear of losing their jobs or being punished for speaking out—a fear rooted in feeling “expendable,” a staff member said."
+          },
+          {
+            "type": "text",
+            "value": "“There is a culture of fear and silence,” another staffer said. “We can’t speak openly about it.”"
+          },
+          {
+            "type": "text",
+            "value": "Their comparative lack of protections, staff said, set them apart from students and faculty."
+          },
+          {
+            "type": "text",
+            "value": "“I’ve seen people fired that has nothing to do with what we’re talking about,” another staff member said. “Just because their bosses wanted them out.”"
+          },
+          {
+            "type": "text",
+            "value": "And when it came to public dissent, those fears only intensified. One staffer who quietly visited the encampment to hear a guest speaker said he was the only staff member he knew who went."
+          },
+          {
+            "type": "text",
+            "value": "“People felt a visceral fear,” he said. “As though what happened to Mahmoud Khalil would happen in an hour—you go to the encampment and next thing you know, you get your pink slip. … There’s no statute of limitations on revenge against staff.”"
+          },
+          {
+            "type": "text",
+            "value": "In March, Immigration and Customs Enforcement agents <a href=\"https://www.columbiaspectator.com/news/2025/03/09/palestinian-activist-mahmoud-khalil-sipa-24-detained-by-immigration-and-customs-enforcement-lawyer-says/\">arrested</a> Khalil, SIPA ’24, a Palestinian activist and lawful permanent resident, in the foyer of his University-owned residence. President Donald Trump’s administration has <a href=\"https://www.columbiaspectator.com/news/2025/03/10/mahmoud-khalil-sipa-24-will-not-be-removed-from-united-states-until-court-orders-otherwise-us-district-judge-writes/\">sought to deport Khalil</a>, who was <a href=\"https://www.columbiaspectator.com/news/2025/06/20/mahmoud-khalil-sipa-24-released-after-102-days-in-detention-center/\">released</a> June 20 on bail after being held at a Louisiana ICE detention center for 102 days."
+          },
+          {
+            "type": "text",
+            "value": "Other staff members described a difference in publicity and media interest."
+          },
+          {
+            "type": "text",
+            "value": "“If a staff member is fired because of our beliefs, there will be no press,” one said. “There will be no headlines.”"
+          },
+          {
+            "type": "text",
+            "value": "Staff highlighted moments when they felt excluded or overlooked by University leadership. When protesters occupied Hamilton Hall, the University initially closed campus access to everyone but students and faculty."
+          },
+          {
+            "type": "text",
+            "value": "“They forgot about us,” the staff member said of the campus closure."
+          },
+          {
+            "type": "text",
+            "value": "Some staff pointed to moments when they were asked to participate in actions they found morally uncomfortable, including distributing citations to students at the encampment or guiding NYPD officers around campus. One staffer said her colleague refused to hand out citations, fearing it would destroy students’ trust."
+          },
+          {
+            "type": "text",
+            "value": "“We have to put on a brave face and act like everything’s okay when all of us were not okay,” she said."
+          },
+          {
+            "type": "text",
+            "value": "Some described being shut out of conversations about decisions that affected their day-to-day jobs. One staffer could not tell a student worker she supervised whether the student could return to work after being arrested, because her boss could not answer her questions."
+          },
+          {
+            "type": "text",
+            "value": "“She was looking to me for answers, and I couldn’t get her any,” the staffer said. “People went silent.”"
+          },
+          {
+            "type": "text",
+            "value": "Staff with student-facing roles said they felt particularly conflicted over instructions from University leadership to “stay out of it.”"
+          },
+          {
+            "type": "text",
+            "value": "“I had so many people telling me, ‘Don’t share your opinion. Got to keep a bipartisan stance, a neutral place,’ and it was really hard,” one said. “My job is to support the students, and if they are emotionally or morally struggling, then we as a staff at large should be able to put aside this crackdown from the higher-ups saying, ‘Stay neutral. Stay neutral,’ and be human beings.”"
+          },
+          {
+            "type": "text",
+            "value": "Staff noted that the political climate varied at times across schools and departments, often depending on senior leadership."
+          },
+          {
+            "type": "text",
+            "value": "One staff member said the dean of their school reassured staff that they would not be fired for speaking out about current issues. Another described certain departments as particularly “vindictive” in its response to staff protest or dissent."
+          },
+          {
+            "type": "text",
+            "value": "A University spokesperson did not respond to a specific request for comment about concerns from staff regarding varying responses to protest and dissent across schools and departments."
+          },
+          {
+            "type": "text",
+            "value": "Yet leaving their positions at the University is not always easy—or even possible. A staffer said she considered leaving but felt she could not due to the volatility of the job market and her continued belief in the purpose and mission of Columbia."
+          },
+          {
+            "type": "text",
+            "value": "“I don’t even know where to go,” she said."
+          },
+          {
+            "type": "text",
+            "value": "The staff member resigning in June said that despite having compromised on her values while working for the University, leaving was still emotional. She had met her husband and her best friends at Columbia, and she loved her colleagues."
+          },
+          {
+            "type": "text",
+            "value": "“It’s just this really weird cognitive dissonance to be like, ‘I am with a bunch of people that I love, and we are all in a place that is bad,’” she said. “And we’re making it run.”"
+          },
+          {
+            "type": "text",
+            "value": "One current staffer, who knows multiple people who left the University over what they saw as its mistreatment of students, support for Israel, or repression of speech, emphasized that their departures were a real loss to the University."
+          },
+          {
+            "type": "text",
+            "value": "“Those are people who may have been here for years and have a rapport with different student bodies that are really critical components of the educational experience here, who are kind of irreparably gone,” he said."
+          },
+          {
+            "type": "text",
+            "value": "Staff sources who voluntarily left acknowledged that not everyone is “privileged” enough to walk away."
+          },
+          {
+            "type": "text",
+            "value": "“People stay for a very, very long time,” one said. “And you learn how to grin and bear it.”"
+          },
+          {
+            "type": "text",
+            "value": "<b>Where is the union?</b>"
+          },
+          {
+            "type": "text",
+            "value": "Coyote’s union membership didn’t prevent her termination. But for those without a union, the risks are even greater."
+          },
+          {
+            "type": "text",
+            "value": "Today, many administrative staff at Columbia are at-will employees, meaning they can be fired at any time for nearly any reason. According to staff and organizers, that vulnerability is partly due to a long history of bargaining unit erosion at the University."
+          },
+          {
+            "type": "text",
+            "value": "When UAW Local 2110 first won recognition at Columbia and signed a contract in the 1980s, the bargaining unit had over 1,000 members. But within a few years, more than 300 support staff union positions had been eliminated, according to Valdez. As Columbia expanded its bureaucratic structure, it replaced union jobs with officer roles that often carried out similar duties but weren’t eligible for union membership."
+          },
+          {
+            "type": "text",
+            "value": "“Some of my co-workers are doing similar or the same work as me, and they’re union because those positions exist from that period,” one nonunionized staff member said."
+          },
+          {
+            "type": "text",
+            "value": "Later, contract negotiations attempted to prevent this kind of erosion by giving the union more power to challenge the creation of new nonunion positions, but staff say the trend has continued."
+          },
+          {
+            "type": "text",
+            "value": "“It’s incumbent on us as union members to fight back against that and improve the contract language that we have, and use the recourse that exists within our contract,” Valdez said."
+          },
+          {
+            "type": "text",
+            "value": "Even with backing from the union in challenging her termination decision, Coyote believes there was still a need for improvement in demonstrating the union’s support for its workers publicly."
+          },
+          {
+            "type": "text",
+            "value": "UAW Local 2110 may have fulfilled its legal requirements in supporting her battle with the University, she said, but student organizers were the ones who provided mutual aid funds and helped her launch a social media campaign to raise awareness about her story."
+          },
+          {
+            "type": "text",
+            "value": "“The union believed what happened to me was wrong and that I had a legal right to win,” Coyote said. “But it’s very different to mount a real pressure campaign and to try to get the message out: ‘Hey, our employer is targeting our workers illegally.’”"
+          },
+          {
+            "type": "text",
+            "value": "UAW Local 2110 did not respond to a request for comment."
+          },
+          {
+            "type": "text",
+            "value": "Coyote described some University staff as “really isolated.”"
+          },
+          {
+            "type": "text",
+            "value": "“They want community, and they want to be able to talk about these issues safely, but the union could do a much better job of providing that community,” she said."
+          },
+          {
+            "type": "text",
+            "value": "But ultimately, for unionized workers, those protections still matter."
+          },
+          {
+            "type": "text",
+            "value": "“To know that I have the back[ing] of my union was really nice,” said one staff member in UAW Local 2110 who attended protests against both the war in Gaza and ICE activity on campus. “That’s why I started to feel more comfortable speaking out.”"
+          },
+          {
+            "type": "text",
+            "value": "Others do not have that support."
+          },
+          {
+            "type": "text",
+            "value": "“I definitely feel—and I know many others feel—pretty limited in what kind of risks are even possible to take because of our position at the University,” one at-will staff member said. “Which is ironic, because the number of staff we’re talking about is huge, and it could join those voices.”"
+          },
+          {
+            "type": "text",
+            "value": "Coyote said in light of the risks that staff face in speaking out, she understands why people are afraid."
+          },
+          {
+            "type": "text",
+            "value": "“I hope that they channel that fear into unionization,” she said. “I really think that is one of the only hopes to respond to this problem.”"
+          },
+          {
+            "type": "text",
+            "value": "<b>The Butler arrests</b>"
+          },
+          {
+            "type": "text",
+            "value": "For many staff, the arrest of students inside Butler Library in May was another breaking point."
+          },
+          {
+            "type": "text",
+            "value": "By then, student arrests were nothing new, but it was the first time that the arrests had occurred inside a University building while staff were actively at work."
+          },
+          {
+            "type": "text",
+            "value": "<i>[READ MORE: </i><a href=\"https://www.columbiaspectator.com/news/2025/05/07/shipman-authorizes-nypd-to-assist-in-securing-butler-library-as-pro-palestinian-protest-continues/\"><i>Shipman authorizes NYPD sweep of pro-Palestinian protest in Butler Library, police in riot gear arrest over 70</i></a><i>]</i>"
+          },
+          {
+            "type": "text",
+            "value": "Two library staffers told Spectator they saw officers from both Public Safety and Allied Universal—the third-party security company the University has been contracting since closing public campus access—stationed or performing checks in unusual spots hours before the arrests, with no explanation. In March, as part of the University’s list of policy changes and additions following Trump’s demands, Columbia announced it would hire Public Safety officers <a href=\"https://www.columbiaspectator.com/news/2025/04/03/trump-told-columbia-to-hire-officers-with-arrest-power-the-university-was-already-planning-on-it/\">authorized to make arrests</a>."
+          },
+          {
+            "type": "text",
+            "value": "One staffer said she felt it was obvious something was coming when she saw the officers in her section of the library."
+          },
+          {
+            "type": "text",
+            "value": "“They know something we don’t,” she recalled thinking. “Because this doesn’t happen.”"
+          },
+          {
+            "type": "text",
+            "value": "Protest warnings from supervisors were inconsistent, staffers said. Some staff got no advance notice and said their supervisors were “in shock.” Others found out their colleagues had been quietly tipped off."
+          },
+          {
+            "type": "text",
+            "value": "One administrator’s email to Barnard library staff, obtained by Spectator, referenced an anticipated “major disruption” at Columbia libraries and said additional officers would be stationed at the Milstein Center for Teaching and Learning in case the disruption affected Barnard."
+          },
+          {
+            "type": "text",
+            "value": "“Whoever was in Butler at that time that was not aware of the administration’s notifications or understanding of the situation—we were all test cases for these peace officers,” a staffer said."
+          },
+          {
+            "type": "text",
+            "value": "The University was aware of the possibility of a disruption in the Morningside campus during finals week, a source familiar with the matter told Spectator. The source said the University had communicated the consequences for Rules of University Conduct violations to the Columbia community, including through an <a href=\"https://communications.news.columbia.edu/news/statement-potential-campus-disruptions\">April statement</a>."
+          },
+          {
+            "type": "text",
+            "value": "The source said that in response to safety concerns during the May disruption, Butler’s administrative leaders are in the process of convening a group of directors and executive committee members to review aspects of the disruption, recommend improvements specific to Butler as well as other library locations where applicable, and work with Public Safety and others to identify preventative measures and protocols for response."
+          },
+          {
+            "type": "text",
+            "value": "The University <a href=\"https://president.columbia.edu/content/fulfilling-our-commitments\">announced in March</a> that it would be hiring 36 special officers with “the ability to remove individuals from campus and/or arrest them.” The announcement followed a <a href=\"https://www.columbiaspectator.com/news/2025/03/14/trump-administration-issues-list-of-demands-columbia-must-meet-to-maintain-federal-funding/\">letter of demands</a> sent by the Trump administration asking the University to give Public Safety officers “full law enforcement authority, including arrest and removal of agitators.”"
+          },
+          {
+            "type": "text",
+            "value": "Some Columbia community members have raised concerns about the officers’ presence on campus. One attendee at an April town hall with University trustees brought forth Reuters <a href=\"https://www.reuters.com/world/us/columbia-universitys-new-campus-patrol-officers-appointed-by-new-york-police-2025-04-04/\">reporting</a> that the special officers had been appointed through the NYPD’s application process in accordance with New York state’s peace officer law, which University spokesperson Samantha Slater confirmed to the outlet."
+          },
+          {
+            "type": "text",
+            "value": "A staffer working in Butler described the moment the arrests began: hearing students scream from the third floor while trying to speak calmly with others just downstairs."
+          },
+          {
+            "type": "text",
+            "value": "“We’re having to talk over cries of pain,” she said."
+          },
+          {
+            "type": "text",
+            "value": "Another staffer said she came in the next morning and walked past the spot where security officers put a student <a href=\"https://youtu.be/4jizdJwIFsc?si=RS4otnKJ3StevaGy&t=215\">in a chokehold</a>."
+          },
+          {
+            "type": "text",
+            "value": "“I felt like I was in the twilight zone,” she said. “I’m replaying it in my head as I’m walking and I’m thinking about how afraid the students must have felt.”"
+          },
+          {
+            "type": "text",
+            "value": "The next day, library staff received an email from the library administration. The email, which Spectator obtained, encouraged them to sign optional thank you cards for Public Safety and Facilities personnel and announced that acting University President Claire Shipman, CC ’86, SIPA ’94, had provided cookies for staff to thank them."
+          },
+          {
+            "type": "text",
+            "value": "“Seeing the videos … [of] Public Safety choking students out, throwing them to the ground,” one staffer said. “And we’re to write them a thank you note.”"
+          },
+          {
+            "type": "text",
+            "value": "Another longtime staffer said the officers in the videos were not the same Public Safety staff she regularly sees."
+          },
+          {
+            "type": "text",
+            "value": "“We know the Public Safety people. We know them by name, we know them by face, and they know us,” she said. “I doubt—I may be wrong—that the Public Safety people that we’ve all gotten to know would have ever done anything like this.”"
+          },
+          {
+            "type": "text",
+            "value": "The arrests occurred ahead of a major budget meeting that library staff were called into the following week—a meeting where many feared that the library budget would be further slashed due to the University’s recent austerity measures."
+          },
+          {
+            "type": "text",
+            "value": "Management indeed announced layoffs in that meeting, according to a staff member."
+          },
+          {
+            "type": "text",
+            "value": "“How little regard we were shown in being able to make decisions about how we would handle Wednesday, right?” she said. “Some of the people that work in Butler weren’t even trusted with the information that the administration already had about what was happening. And to ameliorate all of that, we get President Shipman’s cookies, and then probably people are going to get laid off on Monday, but at least we got to see our students get brutalized and we got to eat cookies.”"
+          },
+          {
+            "type": "text",
+            "value": "Another staffer shared similar sentiments, describing Shipman’s email as “tone deaf.”"
+          },
+          {
+            "type": "text",
+            "value": "A source familiar with the matter said Butler’s administrative leadership circulated the thank-you notes after several library staff members approached them, requesting a way to thank the Facilities team and Public Safety. The source said that Shipman wanted to show her appreciation for impacted staff, adding that her offer to stock the break room with snacks was a recommendation from Butler’s administration."
+          },
+          {
+            "type": "text",
+            "value": "Still, staff organizers said the Butler arrests may have caused some staff perspectives on the University’s actions to shift. One described watching some of her colleagues see footage of the chokehold for the first time after the arrests."
+          },
+          {
+            "type": "text",
+            "value": "“Their faces would turn from just being normal to disgust to sadness to fear to just disbelief,” she said."
+          },
+          {
+            "type": "text",
+            "value": "After the arrests at Butler, she said, more staff have become sympathetic toward the students."
+          },
+          {
+            "type": "text",
+            "value": "“They view it less now as a disruption,” she said. “They’ve become more frustrated and disgusted with the University’s actions.”"
+          },
+          {
+            "type": "text",
+            "value": "<b>Making inroads</b>"
+          },
+          {
+            "type": "text",
+            "value": "Despite the fear, some staff are trying to organize in face of the University’s crackdown on protests."
+          },
+          {
+            "type": "text",
+            "value": "One challenge, staffers said, is the University’s structure itself—administrative operations are “siloed” and decentralized."
+          },
+          {
+            "type": "text",
+            "value": "“Have you seen ‘Severance’?” one staffer joked. “The office is like a labyrinth, and people never see other people in their other offices.”"
+          },
+          {
+            "type": "text",
+            "value": "“The more spread out we are, the more divided we are, the harder it is,” he said."
+          },
+          {
+            "type": "text",
+            "value": "Some staff do not know where their coworkers stand."
+          },
+          {
+            "type": "text",
+            "value": "“I was afraid to even bring it up,” one said. “But I slowly but surely realized a lot of coworkers felt the same as me.”"
+          },
+          {
+            "type": "text",
+            "value": "In the absence of a formal unified structure, organizing has moved into group chats. In what staffers estimate to be dozens of small threads—some with 10 people, others with 100—pro-Palestinian staff share rally plans, news updates, and early-stage strategy discussions."
+          },
+          {
+            "type": "text",
+            "value": "In one group, new members can only join if an existing member recommends them by name and no one objects to their addition within 24 hours. After being added, everyone uses emojis instead of names. This way, members can recognize anyone who joined after them, but not those who had joined before."
+          },
+          {
+            "type": "text",
+            "value": "“For all I know, my boss could be in this chat if she is pro-Palestine,” one person said. “But I don’t know.”"
+          },
+          {
+            "type": "text",
+            "value": "A leading staff organizer in another large group said that she and other leaders have even taken pains to re-interview each other to make sure everyone is still involved and “trustworthy.”"
+          },
+          {
+            "type": "text",
+            "value": "“It’s really easy to have a whistleblower,” she said."
+          },
+          {
+            "type": "text",
+            "value": "That anonymity, while necessary, has slowed efforts."
+          },
+          {
+            "type": "text",
+            "value": "“If you’re in a group with five or six people, there might be another group of five or six people that are trying to do exactly what you’re trying to do in the next building on campus, but you might not ever know they exist,” one source said."
+          },
+          {
+            "type": "text",
+            "value": "Still, some organizers are pushing ahead. One group, led by staff who started meeting during the encampment, has about 100 active members across the University. They are now trying to expand to the medical campus."
+          },
+          {
+            "type": "text",
+            "value": "“The bigger the group, the more people are going to be willing to join, because there’s strength in numbers in that way. They can’t fire all of us, right?” she said."
+          },
+          {
+            "type": "text",
+            "value": "She and others have started mapping out who might be sympathetic, rating potential supporters on a scale of one to five."
+          },
+          {
+            "type": "text",
+            "value": "“We’re going to try to talk to the ‘four’ person, see if we can turn them to a ‘five,’ so they’ll be fully involved,” she said."
+          },
+          {
+            "type": "text",
+            "value": "Others have organized public events. One school held a staff walkout planned entirely by word of mouth, scheduled during lunch so participants wouldn’t have to leave their posts. No one faced repercussions."
+          },
+          {
+            "type": "text",
+            "value": "Still, as an organizer put it, “If staff were to organize something that really disrupted the operations of the school or the University … I think there would be big consequences for it.”"
+          },
+          {
+            "type": "text",
+            "value": "Some staff hope for deeper change—not just protection, but representation. While student councils have <a href=\"https://www.columbiaspectator.com/news/2024/04/22/columbia-college-overwhelmingly-passes-divestment-referendum/\">issued referendums on divestment</a> and faculty have held <a href=\"https://www.columbiaspectator.com/news/2025/02/05/columbia-aaup-hosts-in-defense-of-the-university-forum/\">public forums</a> regarding campus issues, staff have few outlets."
+          },
+          {
+            "type": "text",
+            "value": "Out of over 15,000 University staff, just 10 serve in the University Senate. Faculty, by contrast, hold 60 seats."
+          },
+          {
+            "type": "text",
+            "value": "“We need more democracy, not less at this point,” one staffer said."
+          },
+          {
+            "type": "text",
+            "value": "One staffer referenced the active shooter training that all staff members are required to attend as part of the onboarding process. Such training involves learning what kind of materials stop bullets—not metal cabinets, but wooden cabinets filled with paper—and, if necessary, how to save lives by blocking the door."
+          },
+          {
+            "type": "text",
+            "value": "“We would block bullets with our bodies for the students, you know what I’m saying?” the staffer said. “We take their care as a sacred duty. So the idea that we’re all just going to be sort of sitting around for this is not true.”"
+          },
+          {
+            "type": "text",
+            "value": "<i>Senior Staff Writer Esther Sun can be contacted at esther.sun@columbiaspectator.com. Follow her on X @esthercsun.</i>"
+          },
+          {
+            "type": "text",
+            "value": "<i>Want to keep up with breaking news? Subscribe to our </i><a href=\"https://columbiaspectator.us4.list-manage.com/subscribe?u=a3d2eeb1ae5560ca04f82f042&id=e51c51d62d\"><i>email newsletter </i></a><i>and like Spectator on </i><a href=\"https://www.facebook.com/columbiaspectator\"><i>Facebook</i></a>"
+          }
+        ],
+        "headline": "‘Fear and silence’: Amid campus protests, sympathetic staff report stifled dissent, University retaliation, and painful exits",
+        "dek": "Administrative staff members who resigned in the past year said they could no longer bear to work for the University after witnessing its treatment of students.",
+        "date": "August 8, 2025",
+        "byline": "By <a href=\"https://www.columbiaspectator.com/contributors/esther-sun/\">Esther Sun</a>",
+        "cover_asset": "https://cloudfront-us-east-1.images.arcpublishing.com/spectator/27ZXKYDNC5AHTNPROROUFWXDIM.jpeg",
+        "cover_caption": "Anaïs Fotsing / Deputy Illustrations Editor",
         "USE_NEWS_NAV": true,
         "USE_EYE_NAV": false,
-        "USE_COVER_HED": false,
+        "USE_COVER_HED": true,
         "IS_EMBED": false,
-        "DOC_URL": null
+        "DOC_URL": "https://docs.google.com/document/d/1cS4N1bjzxxWacgB-PefxcLAxeD5wbZZX2nN3qmNhLYk/edit?tab=t.0"
       }
     }
   }
